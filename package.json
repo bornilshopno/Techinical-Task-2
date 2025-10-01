@@ -1,0 +1,11 @@
+{
+  "name": "multi-site-generator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node generate.js"
+  },
+  "dependencies": {
+    "fs-extra": "^11.1.1"
+  }
+}
